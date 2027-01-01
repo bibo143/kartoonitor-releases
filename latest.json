@@ -1,6 +1,6 @@
 {
- "version": "1.2.12",
- "notes": "- Watermark: in the free trial, every video has the Kartoonitor logo with \"Kartoonitor by AFL Shop\" under it\n- With a license, open Menu, Watermark to turn it on or off, and to choose your own logo, text, size and strength, or drag it to any place",
- "size": 80201383,
- "sha256": "fb4b6ce30ad84fbf054b45740e8d032d308e7fafbc54f9fe2e1273752d9e4552"
+ "version": "1.2.13",
+ "notes": "- New action: Scratch head (nagkakamot ng ulo), for people and animals. It can go with any feeling, such as Shy or Sad, and the other hand can still hold a prop.",
+ "size": 80206185,
+ "sha256": "bd515c4dcb455fab91a994f072be2d52b2f331e42bcf54e6264e9b1791b42ab7"
 }
