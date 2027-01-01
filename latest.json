@@ -1,6 +1,6 @@
 {
- "version": "1.2.9",
- "notes": "- The mouth now follows the voice: it opens wide for a, stretches for e and i, goes round for o and u, and closes in every pause\n- Works with the AI voices and with My voice, for people and animals, with every feeling, in close-ups and in the exported video\n- In a chat, the others listen with a closed mouth while one of them speaks",
- "size": 80217417,
- "sha256": "c8c1c0479621ce4783b78e94233d240246b3d47ce9ed72e1eee0e0ddfb15f73d"
+ "version": "1.2.10",
+ "notes": "- In a close-up, the Action tab now lets you choose the feeling on the face\n- The mouth speaks with every feeling in a close-up too",
+ "size": 80177569,
+ "sha256": "e9c305cfb346deb01c5cb164ec89163b3e65fa47908cb9d2be25a376b15f14e0"
 }
