@@ -1,6 +1,6 @@
 {
- "version": "1.1.3",
- "notes": "- Fixed: Edit with AI stopped with \"Gemini has a problem right now (400)\"\n- The AI now follows the scenes and captions that you write in your request\n- When Gemini refuses a request, the app shows Google's reason",
- "size": 79934409,
- "sha256": "e629672328b26e3e43738eee2575156e1d89164f175016c4cbc78098b0731b45"
+ "version": "1.1.4",
+ "notes": "- New actions: Chat and Laugh, for characters and animals\n- \"Everyone in the scene\" gives the whole group the same action in one click\n- Characters and animals now share one section in the timeline, so an animal can go in front of or behind any character\n- Fixed in 1.1.3: Edit with AI stopped with \"Gemini has a problem right now (400)\"",
+ "size": 79952005,
+ "sha256": "dfa5f36550558a993f9d599f425429e317251c24db9fbc85742e45b838419c85"
 }
