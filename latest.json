@@ -1,6 +1,6 @@
 {
- "version": "1.2.15",
- "notes": "- New tab Media: add your own pictures, videos and audio, or drop them on the window\n- Put them on part of the screen or the whole screen, behind or in front of the characters. They have their own layers in the timeline\n- Choose where a video begins, how loud it is, and whether it plays again. Use your own song as the music of the whole story\n- A scene can now be up to 10 minutes long",
- "size": 80927201,
- "sha256": "cfc8429bef33677c5aee151cf6a25b1c0ca754f1457bdff67c1537c171ef39c1"
+ "version": "1.2.16",
+ "notes": "- The built-in voice now sounds the same from scene to scene. All 16 voices have a longer sample, and a line that comes out too high or too low is read again\n- Change a voice or its pitch in all scenes at once, or only in one scene\n- The app tells which scenes have another voice or pitch",
+ "size": 88126969,
+ "sha256": "f3ad3da7deb824374d536148ff1907df6aa559c9807362b1f30dd3bd5d3aa600"
 }
