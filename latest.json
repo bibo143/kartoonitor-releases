@@ -1,6 +1,6 @@
 {
- "version": "1.1.5",
- "notes": "- New actions: Sleep (in a bed), Take a bath (in a bathtub), Swim (in the water) and Sit on a chair\n- Swim works with \"Move a little\" and \"Left to right\", like Walk and Run",
- "size": 79965982,
- "sha256": "a265a3a61a6708a1569169bf09718a794ad6b2d75d47d18e5b140b2893c42334"
+ "version": "1.1.6",
+ "notes": "- New locations: Kitchen, Bathroom, Stairway, Office, Parking area, Mall, Attic and Playground, by day and by night\n- New props: Chair, Table and Bed (in Furniture), Plate, Glass, Soft drink, Juice, Coffee and Bottled water (in Dining)",
+ "size": 79973546,
+ "sha256": "f2536e124c33552208d4dba27d551959b1814af1e447302309759551b6b59d18"
 }
