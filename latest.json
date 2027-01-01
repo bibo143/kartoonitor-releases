@@ -1,6 +1,6 @@
 {
- "version": "1.2.6",
- "notes": "- Every scene can have its own AI voice, language and pitch (Voice tab, on the right), and Use this voice in all scenes puts it everywhere",
- "size": 80185889,
- "sha256": "ca872d3dfe4de7a352a76edca599288d8e5c41f4728cceeedcff51e796527bae"
+ "version": "1.2.7",
+ "notes": "- A click on the last scene brings it to the middle of the timeline, with empty space after it, so that its end is easy to drag\n- The volume of the music can be changed: Audio, Music",
+ "size": 80117556,
+ "sha256": "4c3cb80f8141c4f4d43691c6c6be3ebbad6ee09e1cdb68457e97b875bf102aee"
 }
