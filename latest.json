@@ -1,6 +1,6 @@
 {
- "version": "1.2.2",
- "notes": "- Every scene can have its own caption style and position (Caption tab, on the right)\n- New button: Use this caption in all scenes",
- "size": 80104614,
- "sha256": "33b6b84f9b75de781d787b3b510708b81f395c8595d36736b62cf5863d87db5e"
+ "version": "1.2.3",
+ "notes": "- Mirror position for characters, animals and props: in their tabs and in Action, or with the new round button on the player (or the M key)\n- Delete one layer at a time: point at a character, prop, caption, location, weather, sound or recording in the timeline and press its X, or select it and press Delete\n- Deleting a layer never deletes the whole scene",
+ "size": 80101968,
+ "sha256": "41aee8a82cbad309bf9a0f7ecdd97157a6e7cde034048e0bc6609487e5d97e78"
 }
