@@ -1,6 +1,6 @@
 {
- "version": "1.1.4",
- "notes": "- New actions: Chat and Laugh, for characters and animals\n- \"Everyone in the scene\" gives the whole group the same action in one click\n- Characters and animals now share one section in the timeline, so an animal can go in front of or behind any character\n- Fixed in 1.1.3: Edit with AI stopped with \"Gemini has a problem right now (400)\"",
- "size": 79952005,
- "sha256": "dfa5f36550558a993f9d599f425429e317251c24db9fbc85742e45b838419c85"
+ "version": "1.1.5",
+ "notes": "- New actions: Sleep (in a bed), Take a bath (in a bathtub), Swim (in the water) and Sit on a chair\n- Swim works with \"Move a little\" and \"Left to right\", like Walk and Run",
+ "size": 79965982,
+ "sha256": "a265a3a61a6708a1569169bf09718a794ad6b2d75d47d18e5b140b2893c42334"
 }
