@@ -1,5 +1,7 @@
-# Kartoonitor releases
+# Kartoonitor
 
-Windows installers for Kartoonitor, an app for making short anime-style storytelling videos.
+Windows app for making short anime-style storytelling videos.
 
-Download the newest `Kartoonitor-Setup-x.y.z.exe` from [Releases](https://github.com/bibo143/kartoonitor-releases/releases/latest) and open it. From version 0.7.0, the app tells you when a new version is ready.
+**[Download Kartoonitor 0.7.0](https://raw.githubusercontent.com/bibo143/kartoonitor-releases/main/Kartoonitor-Setup-0.7.0.exe)** for Windows 10 or 11, 64-bit.
+
+Installed apps read `latest.json` and tell you when a new version is ready.
