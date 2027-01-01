@@ -1,6 +1,6 @@
 {
- "version": "1.2.7",
- "notes": "- A click on the last scene brings it to the middle of the timeline, with empty space after it, so that its end is easy to drag\n- The volume of the music can be changed: Audio, Music",
- "size": 80117556,
- "sha256": "4c3cb80f8141c4f4d43691c6c6be3ebbad6ee09e1cdb68457e97b875bf102aee"
+ "version": "1.2.8",
+ "notes": "- Feelings are now separate from the movement: open Action, then Feelings on the face. Somebody can walk, run or sit while crying, laughing or angry\n- 12 feelings: Happy, Laughing, In love, Wow, Shy, Sad, Crying with tears, Angry, Scared, Shocked, Shouting and Out of breath, for people and animals, also in close-ups\n- New movements: Out of breath, Hands up and Hands on chest\n- New prop: Magic wand",
+ "size": 80174709,
+ "sha256": "6c4c88d4a005b63d3a3b5b28fb0ac638d0e1f8b3009571e1c47d891ad85a53d7"
 }
