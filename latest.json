@@ -1,6 +1,6 @@
 {
- "version": "1.2.10",
- "notes": "- In a close-up, the Action tab now lets you choose the feeling on the face\n- The mouth speaks with every feeling in a close-up too",
- "size": 80177569,
- "sha256": "e9c305cfb346deb01c5cb164ec89163b3e65fa47908cb9d2be25a376b15f14e0"
+ "version": "1.2.11",
+ "notes": "- New prop: Log, in Props, Place in the scene, Plants\n- New feeling: Broken heart. A heart beats and breaks next to the head, for people and animals, in close-ups too\n- In love: hearts now float up around the head, and the eyes beat\n- New prop: Broken heart, to hold or to place anywhere",
+ "size": 80214183,
+ "sha256": "bf828db03da0ad783094af80352f7b1b72d3b170de8cc29c97d43df76cc903c1"
 }
