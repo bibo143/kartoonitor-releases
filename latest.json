@@ -1,6 +1,6 @@
 {
- "version": "0.9.0",
- "notes": "- New story now gives an empty timeline. Undo brings the old story back.\n- Day and night: every location by day, by night, or changing from one to the other during the scene.\n- Movement: a character, animal or prop can cross the whole screen, left to right or right to left.\n- New locations: village, city, traffic highway with moving cars, road and cliff.",
- "size": 73395265,
- "sha256": "614457b52fa3b3f71bd44587c75f99d4ff92c3e63608ee5c4cfac03b6af8f141"
+ "version": "1.0.0",
+ "notes": "- Caption position: Top, Center or Below, in the Caption tab\n- Free for 15 days, then a license key is needed. One license works on one PC\n- Menu > License shows the days left and is where you enter a key",
+ "size": 73389387,
+ "sha256": "f9b793d9798dbe5e0de02af798665ec1be714d881b58c26d2508ec1f4b805bd5"
 }
