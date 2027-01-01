@@ -1,6 +1,6 @@
 {
- "version": "1.2.4",
- "notes": "- Copy, cut and paste every layer, or a whole scene: Ctrl+C, Ctrl+X and Ctrl+V, or the right mouse button in the timeline\n- Drag a layer in the timeline to another scene to move it there; hold Ctrl to copy it. Captions, locations and weather change places",
- "size": 80163188,
- "sha256": "584338d9ff26c65c4ff251ccf1408c5824679af4cad6351dd0d546675805babb"
+ "version": "1.2.5",
+ "notes": "- New action Shout, for characters and animals",
+ "size": 80180804,
+ "sha256": "5a26a44fdeedd555266d1eea4c68c2a20bd70443410eb09ccac6eb45bf7a63e5"
 }
