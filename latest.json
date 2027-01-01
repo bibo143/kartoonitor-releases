@@ -1,6 +1,6 @@
 {
- "version": "1.2.5",
- "notes": "- New action Shout, for characters and animals",
- "size": 80180804,
- "sha256": "5a26a44fdeedd555266d1eea4c68c2a20bd70443410eb09ccac6eb45bf7a63e5"
+ "version": "1.2.6",
+ "notes": "- Every scene can have its own AI voice, language and pitch (Voice tab, on the right), and Use this voice in all scenes puts it everywhere",
+ "size": 80185889,
+ "sha256": "ca872d3dfe4de7a352a76edca599288d8e5c41f4728cceeedcff51e796527bae"
 }
