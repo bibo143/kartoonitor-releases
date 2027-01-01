@@ -1,6 +1,6 @@
 {
- "version": "1.2.16",
- "notes": "- The built-in voice now sounds the same from scene to scene. All 16 voices have a longer sample, and a line that comes out too high or too low is read again\n- Change a voice or its pitch in all scenes at once, or only in one scene\n- The app tells which scenes have another voice or pitch",
- "size": 88126969,
- "sha256": "f3ad3da7deb824374d536148ff1907df6aa559c9807362b1f30dd3bd5d3aa600"
+ "version": "1.2.17",
+ "notes": "- The built-in AI voice is faster: the processor (CPU) part was rewritten and the voices are prepared ahead\n- New: Menu > Performance. Choose GPU (graphics card), CPU or Automatic for the AI voice, and test the speed of your PC\n- If the graphics card cannot make the voice, the app goes on with the CPU by itself",
+ "size": 100136607,
+ "sha256": "19a3e29917900e43375b28c8791bbc28b34ef7bf7b2d2e28d79198dc886785aa"
 }
