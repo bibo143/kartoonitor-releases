@@ -1,6 +1,6 @@
 {
- "version": "1.2.13",
- "notes": "- New action: Scratch head (nagkakamot ng ulo), for people and animals. It can go with any feeling, such as Shy or Sad, and the other hand can still hold a prop.",
- "size": 80206185,
- "sha256": "bd515c4dcb455fab91a994f072be2d52b2f331e42bcf54e6264e9b1791b42ab7"
+ "version": "1.2.14",
+ "notes": "- Four more real AI voices in Tagalog, so there are now four boys and four girls. New: Sweet and Grandma (female), Warm and Grandpa (male)\n- In new stories, Lola Sela and Lolo Ambo speak with the grandma and grandpa voices",
+ "size": 80905846,
+ "sha256": "863fea6c7fdd99a82ba85fb8b5859a515601f6d497c118031499a5846b8bc586"
 }
