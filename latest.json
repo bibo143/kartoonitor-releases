@@ -1,6 +1,6 @@
 {
- "version": "0.7.0",
- "notes": "- Characters per scene: every scene can have its own characters and animals, up to 20 with props. Drag them on the player to move them, or drag the yellow corner to change the size.\n- Bisaya AI voices: four new built-in voices, two female and two male.\n- Props in the scene: trees, plants, flowers, fruits, vegetables, bahay kubo, big house, cemetery and haunted house.\n- New locations: mountain landscape, river, spring, waterfall, creek and lake.\n- Updates: the app tells you when a new version is ready.",
- "size": 73303196,
- "sha256": "e6b58908a3103cce6dfb41883820f344f704dec32a5743f4c947b522a4f9b985"
+ "version": "0.8.0",
+ "notes": "- Resize the boxes: drag the line between the choices, the player, the right panel and the timeline.\n- Layers in the timeline: characters, animals, props, location and weather each have their own row.\n- Drag a layer, or its ends, to choose when a character, animal or prop appears and leaves.\n- To front and To back: choose what stands in front.",
+ "size": 73354203,
+ "sha256": "235c73c9e23920be077bcb2e0e3ae2457512ae9e8759719fee884f495a198217"
 }
