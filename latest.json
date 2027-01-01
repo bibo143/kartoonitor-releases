@@ -1,6 +1,6 @@
 {
- "version": "1.2.0",
- "notes": "- New locations: Server room, Airport, Bus terminal, Studio room and Roof deck\n- New characters: Manager, Security guard, Police officer (man and woman), I.T. personnel and Politician\n- New actions: Call on cellphone, Call on telephone, and Greet, shake hands. Two people turn to each other and their hands meet\n- New props: Picture frame, Picture album, Tablet and Telephone, with Cellphone and Laptop together in Props > Gadgets\n- A mute button for every scene in the timeline, for the AI voice and for My voice",
- "size": 80085488,
- "sha256": "c2d15fa940ffc2be85181d157915814745c2aeaa0bc7aa9e28d74e783f4720f5"
+ "version": "1.2.1",
+ "notes": "- New action Eat, with a table, a chair and food. Whoever holds a fruit eats that instead\n- New action Drink: the drink in the hand, or a glass of water\n- New action Knock on a door, with the door",
+ "size": 80139090,
+ "sha256": "84bd3e1a7927d4fe1d062198394ca7d87a106f9785e6900aab4ff96630a7f682"
 }
