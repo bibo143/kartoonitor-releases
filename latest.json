@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "notes": "- Caption position: Top, Center or Below, in the Caption tab\n- Free for 15 days, then a license key is needed. One license works on one PC\n- Menu > License shows the days left and is where you enter a key",
- "size": 73389387,
- "sha256": "f9b793d9798dbe5e0de02af798665ec1be714d881b58c26d2508ec1f4b805bd5"
+ "version": "1.1.0",
+ "notes": "- Sound effects: 88 built-in sounds in the new Audio tab, with their own track in the timeline\n- New characters: Nurse, Doctor, Teacher, Mechanic, Technician, Diwata, Maligno, Angel, Demon\n- Fixed: a character that moves left to right or right to left can now be dragged to either side\n- A cleaner window without the second logo on top",
+ "size": 79928861,
+ "sha256": "9be234e1c2811418b3be4eb6636b1433acbab601008b410964e074fd25a1b4e7"
 }
