@@ -1,6 +1,6 @@
 {
- "version": "1.1.8",
- "notes": "- New actions: Use a computer and Cook rice, each with its own table\n- New props: Refrigerator, Rice cooker, Open book, Notebook, Sticky note, Ballpen, Mop and Pail\n- Books, notebook, sticky note, ballpen and laptop are together in Props > School",
- "size": 79968370,
- "sha256": "b7a1841b05c777ba1bac9cb3d058c9db2a0d426f7c4fb29434ae25bb876d6405"
+ "version": "1.1.9",
+ "notes": "- Record your own voice from the microphone: press Record in the timeline or open Audio, My voice. It gets its own layer in the timeline.\n- Drag a recording to move it, drag its ends to cut it, split it, duplicate it or mute it.\n- A mixer for every recording: volume, pitch, speed, noise removal, even loudness, bass, treble, echo, room, fade in and fade out.\n- Voice styles: Deep, Chipmunk, Monster, Robot, Telephone, Cave and Ghost.\n- Choose which character's mouth moves with your voice, and turn the AI voice off in a scene to use only yours.",
+ "size": 80043102,
+ "sha256": "70019dee7c16ba9281aad88c43611324e457b06a645120b116be3306e6810a95"
 }
