@@ -1,6 +1,6 @@
 {
- "version": "1.1.6",
- "notes": "- New locations: Kitchen, Bathroom, Stairway, Office, Parking area, Mall, Attic and Playground, by day and by night\n- New props: Chair, Table and Bed (in Furniture), Plate, Glass, Soft drink, Juice, Coffee and Bottled water (in Dining)",
- "size": 79973546,
- "sha256": "f2536e124c33552208d4dba27d551959b1814af1e447302309759551b6b59d18"
+ "version": "1.1.7",
+ "notes": "- New locations: Gaming room and Pantry, by day and by night\n- New props: Cup of coffee (on a saucer) and Glass of coffee (in Props > Dining)",
+ "size": 79941133,
+ "sha256": "bb7364521ef67c309fe596b921c30f581091abd785f5ab6b00a86eac782eb570"
 }
