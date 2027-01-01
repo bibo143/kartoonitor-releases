@@ -2,6 +2,6 @@
 
 Windows app for making short anime-style storytelling videos.
 
-**[Download Kartoonitor 1.2.3](https://raw.githubusercontent.com/bibo143/kartoonitor-releases/main/Kartoonitor-Setup-1.2.3.exe)** for Windows 10 or 11, 64-bit. Free for 15 days, then it needs a license key from AFL Shop.
+**[Download Kartoonitor 1.2.4](https://raw.githubusercontent.com/bibo143/kartoonitor-releases/main/Kartoonitor-Setup-1.2.4.exe)** for Windows 10 or 11, 64-bit. Free for 15 days, then it needs a license key from AFL Shop.
 
 Installed apps read `latest.json` and tell you when a new version is ready.

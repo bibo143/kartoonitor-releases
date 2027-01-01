@@ -1,6 +1,6 @@
 {
- "version": "1.2.3",
- "notes": "- Mirror position for characters, animals and props: in their tabs and in Action, or with the new round button on the player (or the M key)\n- Delete one layer at a time: point at a character, prop, caption, location, weather, sound or recording in the timeline and press its X, or select it and press Delete\n- Deleting a layer never deletes the whole scene",
- "size": 80101968,
- "sha256": "41aee8a82cbad309bf9a0f7ecdd97157a6e7cde034048e0bc6609487e5d97e78"
+ "version": "1.2.4",
+ "notes": "- Copy, cut and paste every layer, or a whole scene: Ctrl+C, Ctrl+X and Ctrl+V, or the right mouse button in the timeline\n- Drag a layer in the timeline to another scene to move it there; hold Ctrl to copy it. Captions, locations and weather change places",
+ "size": 80163188,
+ "sha256": "584338d9ff26c65c4ff251ccf1408c5824679af4cad6351dd0d546675805babb"
 }
