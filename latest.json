@@ -1,6 +1,6 @@
 {
- "version": "1.1.7",
- "notes": "- New locations: Gaming room and Pantry, by day and by night\n- New props: Cup of coffee (on a saucer) and Glass of coffee (in Props > Dining)",
- "size": 79941133,
- "sha256": "bb7364521ef67c309fe596b921c30f581091abd785f5ab6b00a86eac782eb570"
+ "version": "1.1.8",
+ "notes": "- New actions: Use a computer and Cook rice, each with its own table\n- New props: Refrigerator, Rice cooker, Open book, Notebook, Sticky note, Ballpen, Mop and Pail\n- Books, notebook, sticky note, ballpen and laptop are together in Props > School",
+ "size": 79968370,
+ "sha256": "b7a1841b05c777ba1bac9cb3d058c9db2a0d426f7c4fb29434ae25bb876d6405"
 }
