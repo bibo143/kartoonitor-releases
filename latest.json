@@ -1,6 +1,6 @@
 {
- "version": "0.8.0",
- "notes": "- Resize the boxes: drag the line between the choices, the player, the right panel and the timeline.\n- Layers in the timeline: characters, animals, props, location and weather each have their own row.\n- Drag a layer, or its ends, to choose when a character, animal or prop appears and leaves.\n- To front and To back: choose what stands in front.",
- "size": 73354203,
- "sha256": "235c73c9e23920be077bcb2e0e3ae2457512ae9e8759719fee884f495a198217"
+ "version": "0.9.0",
+ "notes": "- New story now gives an empty timeline. Undo brings the old story back.\n- Day and night: every location by day, by night, or changing from one to the other during the scene.\n- Movement: a character, animal or prop can cross the whole screen, left to right or right to left.\n- New locations: village, city, traffic highway with moving cars, road and cliff.",
+ "size": 73395265,
+ "sha256": "614457b52fa3b3f71bd44587c75f99d4ff92c3e63608ee5c4cfac03b6af8f141"
 }
