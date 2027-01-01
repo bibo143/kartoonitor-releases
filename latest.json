@@ -1,6 +1,6 @@
 {
- "version": "1.2.11",
- "notes": "- New prop: Log, in Props, Place in the scene, Plants\n- New feeling: Broken heart. A heart beats and breaks next to the head, for people and animals, in close-ups too\n- In love: hearts now float up around the head, and the eyes beat\n- New prop: Broken heart, to hold or to place anywhere",
- "size": 80214183,
- "sha256": "bf828db03da0ad783094af80352f7b1b72d3b170de8cc29c97d43df76cc903c1"
+ "version": "1.2.12",
+ "notes": "- Watermark: in the free trial, every video has the Kartoonitor logo with \"Kartoonitor by AFL Shop\" under it\n- With a license, open Menu, Watermark to turn it on or off, and to choose your own logo, text, size and strength, or drag it to any place",
+ "size": 80201383,
+ "sha256": "fb4b6ce30ad84fbf054b45740e8d032d308e7fafbc54f9fe2e1273752d9e4552"
 }
