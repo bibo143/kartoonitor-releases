@@ -1,6 +1,6 @@
 {
- "version": "1.5.0",
- "notes": "- Nine ready templates for internet businesses: internet plans, service advisory, payment reminder, fiber installation, fiber or wireless, red LOS light, WiFi vendo rates, how to use a WiFi vendo, and WiFi vendo business\n- 14 new icons: router, fiber cable, fiber modem, NAP box, cell tower, pole, WiFi vendo, insert coin, speed, signal, no internet, home internet, repair and bill\n- Find them in Info, under Templates and Icons\n- Cleaner AI voice: the harsh hiss on the letter s is gone, and a faint noise in the pauses is turned down",
- "size": 100407438,
- "sha256": "496a51307eadb18f65363f28973cf494e9e696c761a6257b000d3e981159c607"
+ "version": "1.6.0",
+ "notes": "- Captions have their own layer: add as many as you like to one scene, each with its own length, voice, style and position.\n- Location: use your own picture or video as the background of a scene.\n- Cut, trim, move and delete parts of the music.\n- Slice tool: click a caption, scene, character, prop, sound, recording or the music in the timeline to cut it in two (B).",
+ "size": 100401261,
+ "sha256": "4e98c4cf8531619d5716028920116f177096648558cc49976f7b69d54374a389"
 }
