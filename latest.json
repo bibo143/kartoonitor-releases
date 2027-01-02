@@ -1,6 +1,6 @@
 {
- "version": "1.3.0",
- "notes": "- New: Infographics, in the Info tab. 15 pieces to put in a scene: title, text, big number, checklist, bar, side bar, line, pie and donut charts, percent ring, steps, callout, arrows and circle\n- Write your own words and numbers. The charts draw themselves and come in with a movement\n- Each one has its own layer in the timeline, and you can drag it, make it larger and change its color",
- "size": 100236494,
- "sha256": "b0b8be9a406dd8ba528e8545f2dc1b1c7ae75f184d4977249e9bf959af09c0b8"
+ "version": "1.4.0",
+ "notes": "- New in Infographics: 66 icons for business, school, health, technology and social media\n- Seven more pieces: icon, progress bar, comparison with checks and crosses, before and after, price list, timeline and process\n- Six ready templates for infographic videos: 5 tips, before and after, price list, did you know, a process in steps, and a story on a timeline",
+ "size": 100311290,
+ "sha256": "edd709565933ca61a3a50d5f5872039251b8171daff6930de20ffb6e552f1100"
 }
