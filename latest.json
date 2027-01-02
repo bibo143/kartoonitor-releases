@@ -1,6 +1,6 @@
 {
- "version": "1.2.17",
- "notes": "- The built-in AI voice is faster: the processor (CPU) part was rewritten and the voices are prepared ahead\n- New: Menu > Performance. Choose GPU (graphics card), CPU or Automatic for the AI voice, and test the speed of your PC\n- If the graphics card cannot make the voice, the app goes on with the CPU by itself",
- "size": 100136607,
- "sha256": "19a3e29917900e43375b28c8791bbc28b34ef7bf7b2d2e28d79198dc886785aa"
+ "version": "1.2.18",
+ "notes": "- Splitting a scene with a video: the second part goes on from where the video was, with its sound\n- A video whose sound begins late, or that plays again and again, keeps its sound in step with the picture\n- Long stories start playing faster after the first time\n- New: Voice > Read this line again, when an AI reading came out wrong\n- A reading that was cut off while saving is made again, and the trial is better protected",
+ "size": 100147812,
+ "sha256": "464bb225d8b1314c0a7997dd854d8d5b829f731ea242bedf7a6bc56aae41f429"
 }
